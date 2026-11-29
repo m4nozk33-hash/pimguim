@@ -216,7 +216,8 @@ lb.onclick=function(){lb.classList.remove('on')};
 (function(){
  const EMAIL='m4nozk33@gmail.com', PASS='janeepai';
  const btn=document.getElementById('mediaAdminBtn'),modal=document.getElementById('mediaAdmin'),fileInput=document.getElementById('mediaFiles'),caption=document.getElementById('mediaCaption'),grid=document.querySelector('.gal');
- const KEY='boteco-pinguim-media-v1', IMGKEY='boteco-pinguim-images-v1';\n // Editor exibido no topo da página principal.\n document.body.insertBefore(modal,document.body.firstChild);
+ const KEY='boteco-pinguim-media-v1', IMGKEY='boteco-pinguim-images-v1';
+ // Editor exibido no topo da página principal.\n document.body.insertBefore(modal,document.body.firstChild);
  function get(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
  function imgOverrides(){try{return JSON.parse(localStorage.getItem(IMGKEY)||'{}')}catch(e){return {}}}
  function applyOverrides(){let o=imgOverrides();document.querySelectorAll('img').forEach((im,i)=>{if(o[i])im.src=o[i]})}
