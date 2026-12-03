@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#24211c"/><stop offset="1" stop-color="#050505"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".35" stop-color="#e2a92d"/><stop offset=".7" stop-color="#8d5208"/><stop offset="1" stop-color="#ffe58a"/></linearGradient>
+ <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf2"/><stop offset="1" stop-color="#d8cbb0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="300" cy="300" r="290" fill="url(#bg)" stroke="url(#gold)" stroke-width="9"/>
+<circle cx="300" cy="300" r="275" fill="none" stroke="#a36b16" stroke-width="2"/>
+<text x="300" y="220" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="106" letter-spacing="8" fill="url(#ivory)" stroke="#8c5d19" stroke-width="1.5">BOTECO</text>
+<path d="M95 263H220 M380 263H505" stroke="url(#gold)" stroke-width="5"/>
+<text x="300" y="279" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="43" fill="url(#ivory)">DO</text>
+<text x="300" y="390" text-anchor="middle" font-family="Impact,'Arial Narrow',sans-serif" font-size="110" letter-spacing="5" fill="url(#ivory)" stroke="#8c5d19" stroke-width="1.5">PINGUIM</text>
+<path d="M95 430H210 M390 430H505" stroke="url(#gold)" stroke-width="4"/>
+<g transform="translate(225 444)" filter="url(#glow)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round">
+ <path d="M0 25h54v76q-27 20-54 0z" fill="#b76a12"/><path d="M54 43h17q25 0 17 28q-5 18-34 12" fill="none"/>
+ <path d="M0 25q-8-18 6-24q13-10 22 1q11-13 23 1q10 9 3 22z" fill="#fff4d9"/>
+ <path d="M96 25h54v76q-27 20-54 0z" fill="#b76a12"/><path d="M150 43h17q25 0 17 28q-5 18-34 12" fill="none"/>
+ <path d="M96 25q-8-18 6-24q13-10 22 1q11-13 23 1q10 9 3 22z" fill="#fff4d9"/>
+</g>
+</svg>
